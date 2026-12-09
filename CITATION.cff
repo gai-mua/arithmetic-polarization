@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "Arithmetic Polarization Conjecture. Pure Motives, Intersection Pairings, the Explicit Formula, and the Generalized Riemann Hypothesis"
+version: "1.0.0"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.24996501"
+license: [CC-BY-4.0, Apache-2.0]
+repository-code: "https://github.com/gai-mua/arithmetic-polarization"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+keywords: [arithmetic polarization, explicit formula, Weil positivity, standard conjectures, motives, intersection theory, formal verification]
+preferred-citation:
+  type: article
+  title: "Arithmetic Polarization Conjecture. Pure Motives, Intersection Pairings, the Explicit Formula, and the Generalized Riemann Hypothesis"
+  authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+  year: 2026
+  doi: "10.5281/zenodo.24996501"
+  publisher:
+    name: Zenodo
