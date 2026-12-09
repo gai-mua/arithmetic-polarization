@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.24996501"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24996501-1E5A88?style=flat" alt="DOI 10.5281/zenodo.24996501"></a>
+  <a href="https://hexagonmath.org/abs/2612.00920"><img src="https://img.shields.io/badge/Hexagon-2612.00920-1E5A88?style=flat" alt="Hexagon 2612.00920"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/paper-CC%20BY%204.0-0A131E?style=flat" alt="Paper: CC BY 4.0"></a>
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/Lean%20code-Apache%202.0-0A131E?style=flat" alt="Lean code: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/Lean%204-28%20theorems%2C%2018%20definitions-536372?style=flat" alt="Lean 4: 28 theorems, 18 definitions">
@@ -23,7 +24,7 @@
 
 ***Pure Motives, Intersection Pairings, the Explicit Formula, and the Generalized Riemann Hypothesis***
 
-Vincent Liu · [WiseMotif.ai](https://wisemotif.ai) · Version 1.0.0 · December 2026 · doi:[10.5281/zenodo.24996501](https://doi.org/10.5281/zenodo.24996501)
+Vincent Liu · [WiseMotif.ai](https://wisemotif.ai) · Version 1.0.0 · December 2026 · doi:[10.5281/zenodo.24996501](https://doi.org/10.5281/zenodo.24996501) · hexagon:[2612.00920](https://hexagonmath.org/abs/2612.00920)
 
 A research paper of the GAI-MUA programme of WiseMotif.ai.
 
@@ -137,7 +138,7 @@ as hypotheses, exactly as they are cited in the text. The theorems depend only o
 | [`CITATION.cff`](CITATION.cff) | the citation record |
 | [`LICENSE`](LICENSE), [`LICENSE-APACHE`](LICENSE-APACHE) | the two licences, see [Licence](#licence) |
 
-The LaTeX source is not kept here: it is public through the Hexagon record, whose identifier is added once published.
+The LaTeX source is not kept here: it is public through the [Hexagon record](https://hexagonmath.org/abs/2612.00920).
 
 ## How to reproduce and verify
 
